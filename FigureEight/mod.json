@@ -1,0 +1,13 @@
+{
+  "id": "figureeight",
+  "name": "Figure Eight",
+  "version": "1.0.0",
+  "author": "dufsao189",
+  "description": "A race map made with Half Grip MapKit: a 2.2 km figure-eight whose high side climbs on pillars over the crossing, with barriers along the raised half and a dirt mound beside the bridge. Needs MapKit 1.0.1 or newer.",
+  "icon": "icon.png",
+  "requires": [
+    "mapkit"
+  ],
+  "gameVersion": "0.419",
+  "tools": "1.0.6"
+}
